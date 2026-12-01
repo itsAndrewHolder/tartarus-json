@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "slice": "t_json",
+  "locked_at": "2026-12-01T16:45:40Z",
+  "manifest_hash": "7a3eb303f8ad96369fdeab06474a5efd0eace5e8f81d991d1132d3fe48551b7b",
+  "header_file": "t_json.h",
+  "header_hash": "c9b3db34e686274ee876c11c486f4200d3d5940c84ded299191f2b58a4d589e3",
+  "test_hashes": {
+    "test_t_json.c": "0622160e91f612914498dd6e82e9fdc4fd646cb9071e66c3ad8d3689af9d7683"
+  },
+  "formal_hashes": {
+    "formal_t_json.c": "0a20019ffb9262f58e8cf15cfff0a64d9c37dc6db65d12840b283f840c0a0464"
+  },
+  "lock_digest": "72a3ebd4bb9c12a0990b58401d256b82ac329aaedc623ba5c72e58ab6152e7c4"
+}
