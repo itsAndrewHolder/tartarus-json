@@ -1,8 +1,8 @@
 # tartarus-json (`t_json`)
 
-A clean-room, freestanding, zero-allocation ISO C89 streaming JSON tokenizer and bounded RFC 8259 string escaper—verified end-to-end by all **18 [Tartarus](https://github.com/itsAndrewHolder/Tartarus) v0.1.0 gates**.
+A freestanding, zero-allocation ISO C89 streaming JSON tokenizer and bounded RFC 8259 string escaper—verified end-to-end by all **18 [Tartarus](https://github.com/itsAndrewHolder/Tartarus) v0.1.0 gates**.
 
-Inspired by the zero-copy flat token-array concept of `jsmn`, `t_json` was written from scratch under a strict two-team clean-room process: the implementer worked only from a behavioral specification and RFC 8259, never from upstream source. It uses fixed-width 32-bit types, strict structural validation, parent links, resumable streaming (`PART`/`NOMEM`), and bounded symbolic formal verification (CBMC).
+`t_json` is derived from [`jsmn`](https://github.com/zserge/jsmn) (MIT, Serge A. Zaitsev; see [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)), rewritten for freestanding ISO C89 and Tartarus's gates. An earlier version of this README called it a clean-room implementation; that was wrong, and a real clean-room reimplementation is planned. It uses fixed-width 32-bit types, strict structural validation, parent links, resumable streaming (`PART`/`NOMEM`), and bounded symbolic formal verification (CBMC).
 
 ## Features
 
