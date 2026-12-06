@@ -51,6 +51,10 @@ Reproduce:
 tartarus check . --phase verify --json
 ```
 
+## Status & Upcoming v0.4.0 Clean-Room Sync
+
+This standalone repository still holds the **v0.1.0 jsmn-derived** baseline — [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) applies to every line currently in this repository, and no clean-room claim applies to this snapshot. In the main [Tartarus](https://github.com/itsAndrewHolder/Tartarus) v0.4.0 branch (`m4`), the clean-room redo of `core/t_json` (CP 4.0c, specified from RFC 8259 / jsmn black-box behaviour, beating upstream `>= 1.00x`, with `THIRD-PARTY-NOTICES.md` removed there) is complete and awaiting sync into this repository. By v0.4.0 M5 (CP 5.9–5.12a), Tier 0 slices also move to a strictly preprocessor-free C89 surface keeping **only `#include` and one whole-file include guard per header** (zero function-like macros, zero conditional directives, zero user object-like `#define` constants; C++ consumption via export-generated `.hpp`).
+
 ## License
 
 Dual-licensed under **MIT OR Apache-2.0**, at your option — see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
