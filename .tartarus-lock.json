@@ -1,17 +1,19 @@
 {
   "schema_version": 1,
-  "tartarus_version": "v0.2.0",
-  "rulebook_rev": 2,
+  "tartarus_version": "0.3.0",
+  "rulebook_rev": 3,
   "slice": "t_json",
-  "locked_at": "2026-12-01T19:09:21Z",
-  "manifest_hash": "c964cfaea335eb0097dcfb5622ee7b4a8de6d2d1ac3ffc1fdaa02bba0bf930f0",
+  "locked_at": "2026-12-06T20:22:43Z",
+  "manifest_hash": "028f9c3e3017fcfb9b784515e5ed07d37c4fed01473d7b64a09985bbfa6c02bf",
   "header_file": "t_json.h",
-  "header_hash": "881d74a756fc455baaa2d454a7a0322c23a85a2fb6c00ebd7a1d1d0692004880",
+  "header_hash": "1f18338183b1495471c8a35f57abca08e56f9741cd5274911219aec7ad040628",
   "test_hashes": {
-    "test_t_json.c": "d3036b48f0ae16099ca7720e160569a2660b602a91f5f23d24826b268e9a4017"
+    "test_t_json.c": "8ac1ccfa4d59e8a22bd92e4f0c18e543fd982b3f85fe3a31ef76d673c6c02b61"
   },
   "formal_hashes": {
-    "formal_t_json.c": "4b0d4ac517e7fbe5b6082637248c573d755d9c2bc28a7ff3db8cfe225eaf43e8"
+    "formal_t_json.c": "1b7b67a2bba4ed855b91e7484361eaf61c376b980e88eae84d4e421439cd0fee"
   },
-  "lock_digest": "f25ffabf78d3fd13fd2fa9b78248c43926d8acfbd6a1e7b2c2c013772b19b5cd"
+  "clean_room_spec_hash": "dc95b475bbb8ad360f47d554ad2cf4cc655d93fb5fc4444f33b8664404a7f29b",
+  "compliance": "portable",
+  "lock_digest": "291d020fa5f15b0e65216f34a5035d0acb808d862c1e95b89fdfd70b496d704f"
 }
