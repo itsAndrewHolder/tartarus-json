@@ -1,0 +1,1689 @@
+{
+  "schema": "assert-sites/2",
+  "image": "t_json",
+  "sites": {
+    "01cd66d6": {
+      "file": "t_json/test_t_json.c",
+      "line": 1148,
+      "column": 5,
+      "function": "tc_args_finished",
+      "ordinal": 6,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)\"[1]\", 3U, toks, 4U, \u0026n) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "06b98edd": {
+      "file": "t_json/test_t_json.c",
+      "line": 1059,
+      "column": 5,
+      "function": "test_depth_64_ok",
+      "ordinal": 2,
+      "cond_text": "len == 252U",
+      "kind": "assert"
+    },
+    "06f1eb4e": {
+      "file": "t_json/test_t_json.c",
+      "line": 605,
+      "column": 5,
+      "function": "td_reject",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "07ea3fb0": {
+      "file": "t_json/test_t_json.c",
+      "line": 807,
+      "column": 5,
+      "function": "td_roundtrip",
+      "ordinal": 5,
+      "cond_text": "(n == 1U) \u0026\u0026 (tok[0].type == T_JSON_STRING) \u0026\u0026 (tok[0].start == 1)",
+      "kind": "assert"
+    },
+    "07fc4c93": {
+      "file": "t_json/test_t_json.c",
+      "line": 1044,
+      "column": 5,
+      "function": "tc_depth64_tokens",
+      "ordinal": 8,
+      "cond_text": "(toks[63].start == 63) \u0026\u0026 (toks[63].end == 65) \u0026\u0026 (toks[63].size == 0U)",
+      "kind": "assert"
+    },
+    "07ff3178": {
+      "file": "t_json/test_t_json.c",
+      "line": 1120,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 8,
+      "cond_text": "(n == TEST_FILL_WORD) \u0026\u0026 (td_is_fill(\u0026tok[0]) == T_TRUE)",
+      "kind": "assert"
+    },
+    "0853a077": {
+      "file": "t_json/test_t_json.c",
+      "line": 1122,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 10,
+      "cond_text": "(n == 1U) \u0026\u0026 (tok[0].type == T_JSON_PRIMITIVE)",
+      "kind": "assert"
+    },
+    "0b7f6cd9": {
+      "file": "t_json/t_json.c",
+      "line": 1019,
+      "column": 5,
+      "function": "jp_state_ok",
+      "ordinal": 1,
+      "cond_text": "(ok == T_FALSE) || (p-\u003edepth \u003c= JP_MAX_DEPTH)",
+      "kind": "assert"
+    },
+    "0c7e6e36": {
+      "file": "t_json/test_t_json.c",
+      "line": 1145,
+      "column": 5,
+      "function": "tc_args_finished",
+      "ordinal": 4,
+      "cond_text": "(n == kept) \u0026\u0026 (toks[3].size == 77U)",
+      "kind": "assert"
+    },
+    "11c3d735": {
+      "file": "t_json/test_t_json.c",
+      "line": 1124,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 12,
+      "cond_text": "t_json_parse(\u0026p, NULL, 0U, tok, 1U, \u0026n) == T_JSON_ERR_PART",
+      "kind": "assert"
+    },
+    "128fa2e4": {
+      "file": "t_json/test_t_json.c",
+      "line": 608,
+      "column": 5,
+      "function": "td_reject",
+      "ordinal": 4,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "12e64446": {
+      "file": "t_json/test_t_json.c",
+      "line": 692,
+      "column": 9,
+      "function": "td_escape_row",
+      "ordinal": 8,
+      "cond_text": "td_untouched(dst, r, TEST_ESC_CAP) == T_TRUE",
+      "kind": "assert"
+    },
+    "13ff2634": {
+      "file": "t_json/test_t_json.c",
+      "line": 1098,
+      "column": 5,
+      "function": "test_depth_65_fails",
+      "ordinal": 5,
+      "cond_text": "t_json_parse(\u0026p, buf, len, NULL, 0U, \u0026n) == T_JSON_ERR_DEPTH",
+      "kind": "assert"
+    },
+    "16dea3f3": {
+      "file": "t_json/t_json.c",
+      "line": 875,
+      "column": 5,
+      "function": "jp_take",
+      "ordinal": 1,
+      "cond_text": "act \u003e= JA_OPEN_OBJ",
+      "kind": "assert"
+    },
+    "1744043c": {
+      "file": "t_json/test_t_json.c",
+      "line": 1097,
+      "column": 5,
+      "function": "test_depth_65_fails",
+      "ordinal": 4,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "17adf99d": {
+      "file": "t_json/test_t_json.c",
+      "line": 922,
+      "column": 5,
+      "function": "tc_resume_row",
+      "ordinal": 1,
+      "cond_text": "r-\u003ecount \u003c= TEST_RESUME_TOKS",
+      "kind": "assert"
+    },
+    "188c2fd2": {
+      "file": "t_json/test_t_json.c",
+      "line": 874,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 8,
+      "cond_text": "toks[0].parent == T_JSON_NONE",
+      "kind": "assert"
+    },
+    "1a31c09a": {
+      "file": "t_json/test_t_json.c",
+      "line": 1037,
+      "column": 5,
+      "function": "tc_depth64_tokens",
+      "ordinal": 4,
+      "cond_text": "n == 64U",
+      "kind": "assert"
+    },
+    "1a6df5d8": {
+      "file": "t_json/test_t_json.c",
+      "line": 867,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 2,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)\"[1]\", 3U, toks, 1U, \u0026n) == T_JSON_ERR_NOMEM",
+      "kind": "assert"
+    },
+    "1a8a4652": {
+      "file": "t_json/test_t_json.c",
+      "line": 683,
+      "column": 9,
+      "function": "td_escape_row",
+      "ordinal": 2,
+      "cond_text": "(st == e-\u003estatus) \u0026\u0026 (r == TEST_FILL_WORD)",
+      "kind": "assert"
+    },
+    "1b09c29a": {
+      "file": "t_json/test_t_json.c",
+      "line": 896,
+      "column": 9,
+      "function": "test_nomem_retry",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "1b7aa011": {
+      "file": "t_json/formal_t_json.c",
+      "line": 79,
+      "column": 9,
+      "function": "formal_parse_doc",
+      "ordinal": 5,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "1d7830e3": {
+      "file": "t_json/test_t_json.c",
+      "line": 1146,
+      "column": 5,
+      "function": "tc_args_finished",
+      "ordinal": 5,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "1f040054": {
+      "file": "t_json/test_t_json.c",
+      "line": 765,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 4,
+      "cond_text": "(r == TEST_FILL_WORD) \u0026\u0026 (dst[0] == TEST_FILL)",
+      "kind": "assert"
+    },
+    "1f3309ed": {
+      "file": "t_json/test_t_json.c",
+      "line": 1119,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 7,
+      "cond_text": "t_json_parse(\u0026p, one, T_JSON_MAX_LIMIT + 1UL, tok, 1U, \u0026n) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "2094d26d": {
+      "file": "t_json/formal_t_json.c",
+      "line": 103,
+      "column": 9,
+      "function": "formal_depth",
+      "ordinal": 2,
+      "cond_text": "p.depth \u003c= (t_u32)T_JSON_MAX_DEPTH",
+      "kind": "assert"
+    },
+    "2098dccf": {
+      "file": "t_json/test_t_json.c",
+      "line": 932,
+      "column": 5,
+      "function": "tc_resume_row",
+      "ordinal": 5,
+      "cond_text": "n == r-\u003ecount",
+      "kind": "assert"
+    },
+    "217d1bf3": {
+      "file": "t_json/formal_t_json.c",
+      "line": 87,
+      "column": 5,
+      "function": "formal_parse_doc",
+      "ordinal": 11,
+      "cond_text": "count == FORMAL_DOC_TOKS",
+      "kind": "assert"
+    },
+    "220d99a7": {
+      "file": "t_json/test_t_json.c",
+      "line": 764,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 3,
+      "cond_text": "t_json_escape_str((const t_u8 *)\"ab\", 2U, NULL, 4U, \u0026r) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "226ee23f": {
+      "file": "t_json/test_t_json.c",
+      "line": 904,
+      "column": 9,
+      "function": "test_nomem_retry",
+      "ordinal": 3,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)doc, TEST_RETRY_LEN, big, TEST_RETRY_TOKS, \u0026n) ==\n                 T_JSON_OK",
+      "kind": "assert"
+    },
+    "22a86022": {
+      "file": "t_json/formal_t_json.c",
+      "line": 72,
+      "column": 13,
+      "function": "formal_parse_doc",
+      "ordinal": 2,
+      "cond_text": "(cap \u003c FORMAL_DOC_TOKS) \u0026\u0026 (p.depth \u003c= (t_u32)T_JSON_MAX_DEPTH)",
+      "kind": "assert"
+    },
+    "233748cf": {
+      "file": "t_json/bench_json.c",
+      "line": 21,
+      "column": 9,
+      "function": "bench_work",
+      "ordinal": 2,
+      "cond_text": "status == T_JSON_OK \u0026\u0026 token_count \u003e 0U",
+      "kind": "assert"
+    },
+    "2343689f": {
+      "file": "t_json/test_t_json.c",
+      "line": 543,
+      "column": 5,
+      "function": "td_accept_row",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "23fd3fc3": {
+      "file": "t_json/t_json.c",
+      "line": 840,
+      "column": 5,
+      "function": "jp_find_scalar",
+      "ordinal": 1,
+      "cond_text": "act \u003e= JA_KEY_STR",
+      "kind": "assert"
+    },
+    "2855b31f": {
+      "file": "t_json/test_t_json.c",
+      "line": 873,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 7,
+      "cond_text": "td_tok_eq(\u0026toks[1], \u0026want[1]) == T_TRUE",
+      "kind": "assert"
+    },
+    "2928f6ce": {
+      "file": "t_json/t_json.c",
+      "line": 1141,
+      "column": 5,
+      "function": "je_write",
+      "ordinal": 1,
+      "cond_text": "o == need",
+      "kind": "assert"
+    },
+    "29382dbf": {
+      "file": "t_json/t_json.c",
+      "line": 466,
+      "column": 5,
+      "function": "jp_utf8",
+      "ordinal": 1,
+      "cond_text": "(cls \u003e= SC_LEAD) \u0026\u0026 (cls \u003c= SC_LAST) \u0026\u0026 (i \u003c len)",
+      "kind": "assert"
+    },
+    "2a2e4df5": {
+      "file": "t_json/test_t_json.c",
+      "line": 1138,
+      "column": 5,
+      "function": "tc_args_finished",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "2b7e0bbc": {
+      "file": "t_json/test_t_json.c",
+      "line": 550,
+      "column": 13,
+      "function": "td_accept_row",
+      "ordinal": 4,
+      "cond_text": "td_tok_eq(\u0026toks[i], \u0026tv_toks[row-\u003efirst + i]) == T_TRUE",
+      "kind": "assert"
+    },
+    "2b9e7735": {
+      "file": "t_json/formal_t_json.c",
+      "line": 109,
+      "column": 5,
+      "function": "formal_depth",
+      "ordinal": 6,
+      "cond_text": "count == 7U",
+      "kind": "assert"
+    },
+    "2ce6ef25": {
+      "file": "t_json/test_t_json.c",
+      "line": 820,
+      "column": 5,
+      "function": "test_escape_roundtrip",
+      "ordinal": 1,
+      "cond_text": "i == TV_ESC_ROWS",
+      "kind": "assert"
+    },
+    "2d9399d8": {
+      "file": "t_json/test_t_json.c",
+      "line": 767,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 6,
+      "cond_text": "r == 0U",
+      "kind": "assert"
+    },
+    "3159ff68": {
+      "file": "t_json/test_t_json.c",
+      "line": 523,
+      "column": 5,
+      "function": "td_count",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "31b1f91d": {
+      "file": "t_json/test_t_json.c",
+      "line": 869,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 4,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "328bf4a3": {
+      "file": "t_json/test_t_json.c",
+      "line": 606,
+      "column": 5,
+      "function": "td_reject",
+      "ordinal": 2,
+      "cond_text": "t_json_parse(\u0026p, in, len, toks, TEST_TOKS, \u0026n) == want",
+      "kind": "assert"
+    },
+    "338321ca": {
+      "file": "t_json/formal_t_json.c",
+      "line": 141,
+      "column": 5,
+      "function": "formal_escape",
+      "ordinal": 9,
+      "cond_text": "r == FORMAL_SRC_R",
+      "kind": "assert"
+    },
+    "33e4a98a": {
+      "file": "t_json/test_t_json.c",
+      "line": 1345,
+      "column": 9,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 6,
+      "cond_text": "t_json_table_entry(T_JSON_TBL_ESCLEN, c) == tc_esclen(b)",
+      "kind": "assert"
+    },
+    "35094786": {
+      "file": "t_json/formal_t_json.c",
+      "line": 134,
+      "column": 13,
+      "function": "formal_escape",
+      "ordinal": 5,
+      "cond_text": "dst[i] == FORMAL_FILL",
+      "kind": "assert"
+    },
+    "38161f5b": {
+      "file": "t_json/test_t_json.c",
+      "line": 576,
+      "column": 5,
+      "function": "td_accept_a46",
+      "ordinal": 5,
+      "cond_text": "td_tok_eq(\u0026toks[3], \u0026a46_tok3) == T_TRUE",
+      "kind": "assert"
+    },
+    "3912aac1": {
+      "file": "t_json/test_t_json.c",
+      "line": 1117,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 5,
+      "cond_text": "t_json_parse(\u0026p, NULL, 1U, tok, 1U, \u0026n) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "3d9cf993": {
+      "file": "t_json/formal_t_json.c",
+      "line": 104,
+      "column": 9,
+      "function": "formal_depth",
+      "ordinal": 3,
+      "cond_text": "(st == T_JSON_ERR_DEPTH) == (caps[i] \u003e= (t_u32)T_JSON_MAX_DEPTH)",
+      "kind": "assert"
+    },
+    "3f3dbb58": {
+      "file": "t_json/test_t_json.c",
+      "line": 637,
+      "column": 5,
+      "function": "test_count_mode",
+      "ordinal": 1,
+      "cond_text": "i == TV_CNT_ROWS",
+      "kind": "assert"
+    },
+    "402f74d6": {
+      "file": "t_json/test_t_json.c",
+      "line": 871,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 5,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)\"[1]\", 3U, toks, 2U, \u0026n) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "41caca08": {
+      "file": "t_json/t_json.c",
+      "line": 568,
+      "column": 5,
+      "function": "jp_escape",
+      "ordinal": 1,
+      "cond_text": "i \u003c len",
+      "kind": "assert"
+    },
+    "43576474": {
+      "file": "t_json/test_t_json.c",
+      "line": 583,
+      "column": 5,
+      "function": "td_accept_a46",
+      "ordinal": 7,
+      "cond_text": "kids == 9U",
+      "kind": "assert"
+    },
+    "437af7a8": {
+      "file": "t_json/test_t_json.c",
+      "line": 530,
+      "column": 9,
+      "function": "td_count",
+      "ordinal": 4,
+      "cond_text": "n == TEST_FILL_WORD",
+      "kind": "assert"
+    },
+    "43829851": {
+      "file": "t_json/formal_t_json.c",
+      "line": 140,
+      "column": 5,
+      "function": "formal_escape",
+      "ordinal": 8,
+      "cond_text": "t_json_escape_str(formal_src, FORMAL_SRC_LEN, NULL, 0U, \u0026r) == T_JSON_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "44382580": {
+      "file": "t_json/test_t_json.c",
+      "line": 798,
+      "column": 5,
+      "function": "td_roundtrip",
+      "ordinal": 1,
+      "cond_text": "(e-\u003eout_len + 2U) \u003c= TEST_ESC_CAP",
+      "kind": "assert"
+    },
+    "44b16020": {
+      "file": "t_json/test_t_json.c",
+      "line": 1140,
+      "column": 5,
+      "function": "tc_args_finished",
+      "ordinal": 2,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)in, 3U, toks, 4U, \u0026n) == first",
+      "kind": "assert"
+    },
+    "47775ad7": {
+      "file": "t_json/formal_t_json.c",
+      "line": 82,
+      "column": 9,
+      "function": "formal_parse_doc",
+      "ordinal": 7,
+      "cond_text": "p.depth \u003c= (t_u32)T_JSON_MAX_DEPTH",
+      "kind": "assert"
+    },
+    "48adea65": {
+      "file": "t_json/t_json.c",
+      "line": 711,
+      "column": 5,
+      "function": "jp_literal_whole",
+      "ordinal": 1,
+      "cond_text": "(n \u003c= 5U) \u0026\u0026 ((len - at) \u003e n)",
+      "kind": "assert"
+    },
+    "4cf7376d": {
+      "file": "t_json/t_json.c",
+      "line": 729,
+      "column": 5,
+      "function": "jp_scan_literal",
+      "ordinal": 1,
+      "cond_text": "at \u003c len",
+      "kind": "assert"
+    },
+    "4cfadfe4": {
+      "file": "t_json/test_t_json.c",
+      "line": 1346,
+      "column": 9,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 7,
+      "cond_text": "t_json_table_entry(T_JSON_TBL_ESCCHAR, c) == tc_escchar(b)",
+      "kind": "assert"
+    },
+    "4d381fe2": {
+      "file": "t_json/formal_t_json.c",
+      "line": 76,
+      "column": 9,
+      "function": "formal_parse_doc",
+      "ordinal": 4,
+      "cond_text": "(count == FORMAL_DOC_TOKS) \u0026\u0026 (toks[FORMAL_DOC_TOKS - 1U].parent == 8)",
+      "kind": "assert"
+    },
+    "4e518093": {
+      "file": "t_json/test_t_json.c",
+      "line": 1055,
+      "column": 5,
+      "function": "test_depth_64_ok",
+      "ordinal": 1,
+      "cond_text": "len == 380U",
+      "kind": "assert"
+    },
+    "4e57215e": {
+      "file": "t_json/test_t_json.c",
+      "line": 939,
+      "column": 9,
+      "function": "tc_resume_row",
+      "ordinal": 8,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)r-\u003ein, k, NULL, 0U, \u0026n) == T_JSON_ERR_PART",
+      "kind": "assert"
+    },
+    "4ed49fcd": {
+      "file": "t_json/test_t_json.c",
+      "line": 769,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 8,
+      "cond_text": "(r == 0U) \u0026\u0026 (dst[0] == TEST_FILL)",
+      "kind": "assert"
+    },
+    "518d5871": {
+      "file": "t_json/formal_t_json.c",
+      "line": 101,
+      "column": 9,
+      "function": "formal_depth",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "52510e81": {
+      "file": "t_json/t_json.c",
+      "line": 817,
+      "column": 5,
+      "function": "jp_find_primitive",
+      "ordinal": 1,
+      "cond_text": "act \u003e= JA_NUMBER",
+      "kind": "assert"
+    },
+    "53ddfd39": {
+      "file": "t_json/test_t_json.c",
+      "line": 1348,
+      "column": 5,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 8,
+      "cond_text": "t_json_table_entry((t_json_table_t)T_JSON_TBL_COUNT, 0U) == 0xFFFFFFFFUL",
+      "kind": "assert"
+    },
+    "5402a1cd": {
+      "file": "t_json/test_t_json.c",
+      "line": 1045,
+      "column": 5,
+      "function": "tc_depth64_tokens",
+      "ordinal": 9,
+      "cond_text": "toks[63].parent == 62",
+      "kind": "assert"
+    },
+    "5534e059": {
+      "file": "t_json/formal_t_json.c",
+      "line": 84,
+      "column": 5,
+      "function": "formal_parse_doc",
+      "ordinal": 8,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "556337ee": {
+      "file": "t_json/t_json.c",
+      "line": 1037,
+      "column": 5,
+      "function": "t_json_init",
+      "ordinal": 1,
+      "cond_text": "jp_state_ok(p) == T_TRUE",
+      "kind": "assert"
+    },
+    "55ab1693": {
+      "file": "t_json/test_t_json.c",
+      "line": 868,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 3,
+      "cond_text": "n == TEST_FILL_WORD",
+      "kind": "assert"
+    },
+    "57e0f487": {
+      "file": "t_json/test_t_json.c",
+      "line": 1094,
+      "column": 5,
+      "function": "test_depth_65_fails",
+      "ordinal": 3,
+      "cond_text": "len == 254U",
+      "kind": "assert"
+    },
+    "58e2d856": {
+      "file": "t_json/formal_t_json.c",
+      "line": 129,
+      "column": 13,
+      "function": "formal_escape",
+      "ordinal": 3,
+      "cond_text": "dst[i] == FORMAL_FILL",
+      "kind": "assert"
+    },
+    "5a56bf8d": {
+      "file": "t_json/test_t_json.c",
+      "line": 832,
+      "column": 5,
+      "function": "tc_expect",
+      "ordinal": 3,
+      "cond_text": "t_json_parse(\u0026p, in, len, toks, cap, \u0026n) == want",
+      "kind": "assert"
+    },
+    "5dd5dae3": {
+      "file": "t_json/t_json.c",
+      "line": 589,
+      "column": 5,
+      "function": "jp_string_special",
+      "ordinal": 1,
+      "cond_text": "*at \u003c len",
+      "kind": "assert"
+    },
+    "6279bf43": {
+      "file": "t_json/test_t_json.c",
+      "line": 526,
+      "column": 5,
+      "function": "td_count",
+      "ordinal": 2,
+      "cond_text": "st == want",
+      "kind": "assert"
+    },
+    "6405b4a8": {
+      "file": "t_json/test_t_json.c",
+      "line": 926,
+      "column": 9,
+      "function": "tc_resume_row",
+      "ordinal": 3,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)r-\u003ein, k, toks, TEST_RESUME_TOKS, \u0026n) ==\n                 T_JSON_ERR_PART",
+      "kind": "assert"
+    },
+    "64ecc36f": {
+      "file": "t_json/formal_t_json.c",
+      "line": 80,
+      "column": 9,
+      "function": "formal_parse_doc",
+      "ordinal": 6,
+      "cond_text": "(t_json_parse(\u0026p, doc, cuts[i], NULL, 0U, \u0026count) == T_JSON_ERR_PART) ||\n                 (cuts[i] == FORMAL_DOC_LEN)",
+      "kind": "assert"
+    },
+    "65e3a768": {
+      "file": "t_json/test_t_json.c",
+      "line": 738,
+      "column": 5,
+      "function": "test_escape_control_chars",
+      "ordinal": 1,
+      "cond_text": "td_esc(10U)-\u003eout_len == 172U",
+      "kind": "assert"
+    },
+    "66523ea8": {
+      "file": "t_json/test_t_json.c",
+      "line": 1116,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 4,
+      "cond_text": "t_json_parse(\u0026p, one, 1U, tok, 1U, NULL) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "67430c73": {
+      "file": "t_json/test_t_json.c",
+      "line": 806,
+      "column": 5,
+      "function": "td_roundtrip",
+      "ordinal": 4,
+      "cond_text": "t_json_parse(\u0026p, lit, r + 2U, tok, 2U, \u0026n) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "674dd18d": {
+      "file": "t_json/bench_json.c",
+      "line": 18,
+      "column": 9,
+      "function": "bench_work",
+      "ordinal": 1,
+      "cond_text": "status == T_JSON_OK",
+      "kind": "assert"
+    },
+    "679e34cc": {
+      "file": "t_json/test_t_json.c",
+      "line": 691,
+      "column": 9,
+      "function": "td_escape_row",
+      "ordinal": 7,
+      "cond_text": "td_bytes_eq(dst, (const t_u8 *)e-\u003eout, r) == T_TRUE",
+      "kind": "assert"
+    },
+    "6815cdda": {
+      "file": "t_json/t_json.c",
+      "line": 545,
+      "column": 5,
+      "function": "jp_unicode",
+      "ordinal": 1,
+      "cond_text": "(i \u003c len) \u0026\u0026 ((len - i) \u003e 1U)",
+      "kind": "assert"
+    },
+    "6a38de52": {
+      "file": "t_json/test_t_json.c",
+      "line": 610,
+      "column": 5,
+      "function": "td_reject",
+      "ordinal": 6,
+      "cond_text": "n == TEST_FILL_WORD",
+      "kind": "assert"
+    },
+    "6b262976": {
+      "file": "t_json/t_json.c",
+      "line": 1069,
+      "column": 5,
+      "function": "t_json_parse",
+      "ordinal": 1,
+      "cond_text": "work.depth \u003c= JP_MAX_DEPTH",
+      "kind": "assert"
+    },
+    "6cb8f454": {
+      "file": "t_json/test_t_json.c",
+      "line": 1114,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 2,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "6d326996": {
+      "file": "t_json/test_t_json.c",
+      "line": 1035,
+      "column": 5,
+      "function": "tc_depth64_tokens",
+      "ordinal": 2,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "6d33e484": {
+      "file": "t_json/formal_t_json.c",
+      "line": 70,
+      "column": 9,
+      "function": "formal_parse_doc",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "6dcaf2d5": {
+      "file": "t_json/t_json.c",
+      "line": 1201,
+      "column": 5,
+      "function": "t_json_table_entry",
+      "ordinal": 1,
+      "cond_text": "(v \u003c JT_SIZE) || (v == JP_NO_TABLE)",
+      "kind": "assert"
+    },
+    "6fe061bc": {
+      "file": "t_json/t_json.c",
+      "line": 934,
+      "column": 9,
+      "function": "jp_glue",
+      "ordinal": 1,
+      "cond_text": "p-\u003epos \u003c in-\u003elen",
+      "kind": "assert"
+    },
+    "7080648b": {
+      "file": "t_json/formal_t_json.c",
+      "line": 125,
+      "column": 5,
+      "function": "formal_escape",
+      "ordinal": 1,
+      "cond_text": "r == FORMAL_SRC_R",
+      "kind": "assert"
+    },
+    "71774848": {
+      "file": "t_json/t_json.c",
+      "line": 517,
+      "column": 5,
+      "function": "jp_low_half",
+      "ordinal": 1,
+      "cond_text": "j \u003c= len",
+      "kind": "assert"
+    },
+    "727c33b6": {
+      "file": "t_json/test_t_json.c",
+      "line": 1126,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 14,
+      "cond_text": "t_json_parse(\u0026p, one, 1U, tok, 0U, \u0026n) == T_JSON_ERR_NOMEM",
+      "kind": "assert"
+    },
+    "729612e9": {
+      "file": "t_json/test_t_json.c",
+      "line": 528,
+      "column": 9,
+      "function": "td_count",
+      "ordinal": 3,
+      "cond_text": "n == count",
+      "kind": "assert"
+    },
+    "77c4b2dc": {
+      "file": "t_json/test_t_json.c",
+      "line": 1090,
+      "column": 5,
+      "function": "test_depth_65_fails",
+      "ordinal": 2,
+      "cond_text": "len == 386U",
+      "kind": "assert"
+    },
+    "7987cccc": {
+      "file": "t_json/test_t_json.c",
+      "line": 676,
+      "column": 5,
+      "function": "td_escape_row",
+      "ordinal": 1,
+      "cond_text": "cap \u003c= TEST_ESC_CAP",
+      "kind": "assert"
+    },
+    "7a3663cd": {
+      "file": "t_json/test_t_json.c",
+      "line": 766,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 5,
+      "cond_text": "t_json_escape_str(NULL, 0U, NULL, 0U, \u0026r) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "7ab95060": {
+      "file": "t_json/test_t_json.c",
+      "line": 906,
+      "column": 9,
+      "function": "test_nomem_retry",
+      "ordinal": 4,
+      "cond_text": "n == 6U",
+      "kind": "assert"
+    },
+    "7b3dc99d": {
+      "file": "t_json/test_t_json.c",
+      "line": 1125,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 13,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "7b8c4278": {
+      "file": "t_json/test_t_json.c",
+      "line": 607,
+      "column": 5,
+      "function": "td_reject",
+      "ordinal": 3,
+      "cond_text": "n == TEST_FILL_WORD",
+      "kind": "assert"
+    },
+    "7eeb1546": {
+      "file": "t_json/test_t_json.c",
+      "line": 1113,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 1,
+      "cond_text": "t_json_init(NULL) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "8116f159": {
+      "file": "t_json/formal_t_json.c",
+      "line": 85,
+      "column": 5,
+      "function": "formal_parse_doc",
+      "ordinal": 9,
+      "cond_text": "t_json_parse(\u0026p, doc, cuts[1], toks, FORMAL_DOC_TOKS, \u0026count) == T_JSON_ERR_PART",
+      "kind": "assert"
+    },
+    "816be202": {
+      "file": "t_json/formal_t_json.c",
+      "line": 132,
+      "column": 9,
+      "function": "formal_escape",
+      "ordinal": 4,
+      "cond_text": "(st == T_JSON_OK) \u0026\u0026 (r \u003c= cap)",
+      "kind": "assert"
+    },
+    "847ca2f6": {
+      "file": "t_json/test_t_json.c",
+      "line": 831,
+      "column": 5,
+      "function": "tc_expect",
+      "ordinal": 2,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "849cbf1f": {
+      "file": "t_json/t_json.c",
+      "line": 447,
+      "column": 5,
+      "function": "jp_close",
+      "ordinal": 1,
+      "cond_text": "p-\u003edepth \u003c JP_MAX_DEPTH",
+      "kind": "assert"
+    },
+    "862cc579": {
+      "file": "t_json/test_t_json.c",
+      "line": 1036,
+      "column": 5,
+      "function": "tc_depth64_tokens",
+      "ordinal": 3,
+      "cond_text": "t_json_parse(\u0026p, buf, len, toks, TEST_TOKS, \u0026n) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "881a9383": {
+      "file": "t_json/test_t_json.c",
+      "line": 545,
+      "column": 5,
+      "function": "td_accept_row",
+      "ordinal": 2,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)row-\u003ein, row-\u003elen, toks, TEST_TOKS, \u0026n) ==\n             T_JSON_OK",
+      "kind": "assert"
+    },
+    "88c98ce4": {
+      "file": "t_json/test_t_json.c",
+      "line": 805,
+      "column": 5,
+      "function": "td_roundtrip",
+      "ordinal": 3,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "89e3344f": {
+      "file": "t_json/t_json.c",
+      "line": 362,
+      "column": 5,
+      "function": "jp_claim",
+      "ordinal": 1,
+      "cond_text": "type != T_JSON_UNDEFINED",
+      "kind": "assert"
+    },
+    "8cf97926": {
+      "file": "t_json/test_t_json.c",
+      "line": 1123,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 11,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "91094ddd": {
+      "file": "t_json/test_t_json.c",
+      "line": 570,
+      "column": 5,
+      "function": "td_accept_a46",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "9192a3ed": {
+      "file": "t_json/t_json.c",
+      "line": 625,
+      "column": 5,
+      "function": "jp_scan_string",
+      "ordinal": 1,
+      "cond_text": "(res != JR_DONE) || (i \u003c len)",
+      "kind": "assert"
+    },
+    "944de0ea": {
+      "file": "t_json/test_t_json.c",
+      "line": 808,
+      "column": 5,
+      "function": "td_roundtrip",
+      "ordinal": 6,
+      "cond_text": "(tok[0].end == (t_i32)close) \u0026\u0026 (tok[0].parent == T_JSON_NONE)",
+      "kind": "assert"
+    },
+    "94c36bbe": {
+      "file": "t_json/test_t_json.c",
+      "line": 547,
+      "column": 5,
+      "function": "td_accept_row",
+      "ordinal": 3,
+      "cond_text": "n == row-\u003ecount",
+      "kind": "assert"
+    },
+    "94deebea": {
+      "file": "t_json/test_t_json.c",
+      "line": 1118,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 6,
+      "cond_text": "t_json_parse(\u0026p, one, 1U, NULL, 1U, \u0026n) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "963d2ccc": {
+      "file": "t_json/test_t_json.c",
+      "line": 1039,
+      "column": 9,
+      "function": "tc_depth64_tokens",
+      "ordinal": 5,
+      "cond_text": "(toks[k].type == T_JSON_ARRAY) \u0026\u0026 (toks[k].start == (t_i32)k)",
+      "kind": "assert"
+    },
+    "96bf15fc": {
+      "file": "t_json/test_t_json.c",
+      "line": 934,
+      "column": 9,
+      "function": "tc_resume_row",
+      "ordinal": 6,
+      "cond_text": "td_tok_eq(\u0026toks[i], \u0026tv_toks[r-\u003efirst + i]) == T_TRUE",
+      "kind": "assert"
+    },
+    "971f3ae7": {
+      "file": "t_json/test_t_json.c",
+      "line": 800,
+      "column": 5,
+      "function": "td_roundtrip",
+      "ordinal": 2,
+      "cond_text": "t_json_escape_str((const t_u8 *)e-\u003ein, e-\u003elen, \u0026lit[1], TEST_ESC_CAP - 2U, \u0026r) ==\n             T_JSON_OK",
+      "kind": "assert"
+    },
+    "9854513a": {
+      "file": "t_json/test_t_json.c",
+      "line": 830,
+      "column": 5,
+      "function": "tc_expect",
+      "ordinal": 1,
+      "cond_text": "cap \u003c= TEST_TOKS",
+      "kind": "assert"
+    },
+    "9a4115c0": {
+      "file": "t_json/test_t_json.c",
+      "line": 575,
+      "column": 5,
+      "function": "td_accept_a46",
+      "ordinal": 4,
+      "cond_text": "td_tok_eq(\u0026toks[0], \u0026a46_root) == T_TRUE",
+      "kind": "assert"
+    },
+    "9a4adafb": {
+      "file": "t_json/test_t_json.c",
+      "line": 872,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 6,
+      "cond_text": "(n == 2U) \u0026\u0026 (td_tok_eq(\u0026toks[0], \u0026want[0]) == T_TRUE)",
+      "kind": "assert"
+    },
+    "9b4e21a4": {
+      "file": "t_json/formal_t_json.c",
+      "line": 139,
+      "column": 5,
+      "function": "formal_escape",
+      "ordinal": 7,
+      "cond_text": "r == 0U",
+      "kind": "assert"
+    },
+    "9cea3113": {
+      "file": "t_json/test_t_json.c",
+      "line": 1343,
+      "column": 9,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 4,
+      "cond_text": "t_json_table_entry(T_JSON_TBL_ESCAPE, c) == tc_escape(b)",
+      "kind": "assert"
+    },
+    "9dc2c398": {
+      "file": "t_json/test_t_json.c",
+      "line": 1042,
+      "column": 9,
+      "function": "tc_depth64_tokens",
+      "ordinal": 7,
+      "cond_text": "toks[k].parent == ((t_i32)k - 1)",
+      "kind": "assert"
+    },
+    "9e097cc2": {
+      "file": "t_json/t_json.c",
+      "line": 695,
+      "column": 5,
+      "function": "jp_scan_number",
+      "ordinal": 1,
+      "cond_text": "*end \u003c= len",
+      "kind": "assert"
+    },
+    "9ef4eba3": {
+      "file": "t_json/test_t_json.c",
+      "line": 1099,
+      "column": 5,
+      "function": "test_depth_65_fails",
+      "ordinal": 6,
+      "cond_text": "t_json_parse(\u0026p, buf, len, NULL, 0U, \u0026n) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "9f186d89": {
+      "file": "t_json/test_t_json.c",
+      "line": 1342,
+      "column": 9,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 3,
+      "cond_text": "t_json_table_entry(T_JSON_TBL_NUMBER, c) == tc_number(b)",
+      "kind": "assert"
+    },
+    "a003820b": {
+      "file": "t_json/test_t_json.c",
+      "line": 689,
+      "column": 9,
+      "function": "td_escape_row",
+      "ordinal": 6,
+      "cond_text": "(st == T_JSON_OK) \u0026\u0026 (r == e-\u003eout_len)",
+      "kind": "assert"
+    },
+    "a0e4d3e0": {
+      "file": "t_json/test_t_json.c",
+      "line": 699,
+      "column": 5,
+      "function": "td_esc",
+      "ordinal": 1,
+      "cond_text": "(num \u003e= 1U) \u0026\u0026 (num \u003c= TV_ESC_ROWS)",
+      "kind": "assert"
+    },
+    "a1532b57": {
+      "file": "t_json/test_t_json.c",
+      "line": 1084,
+      "column": 5,
+      "function": "test_depth_65_fails",
+      "ordinal": 1,
+      "cond_text": "len == 130U",
+      "kind": "assert"
+    },
+    "a22f5f66": {
+      "file": "t_json/test_t_json.c",
+      "line": 574,
+      "column": 5,
+      "function": "td_accept_a46",
+      "ordinal": 3,
+      "cond_text": "n == TEST_A46_TOKS",
+      "kind": "assert"
+    },
+    "a27d5250": {
+      "file": "t_json/test_t_json.c",
+      "line": 936,
+      "column": 5,
+      "function": "tc_resume_row",
+      "ordinal": 7,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "a36c385e": {
+      "file": "t_json/test_t_json.c",
+      "line": 762,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 2,
+      "cond_text": "t_json_escape_str(NULL, 1U, dst, 4U, \u0026r) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "a7e46eb0": {
+      "file": "t_json/t_json.c",
+      "line": 948,
+      "column": 5,
+      "function": "jp_step",
+      "ordinal": 1,
+      "cond_text": "p-\u003epos \u003c in-\u003elen",
+      "kind": "assert"
+    },
+    "aaafb340": {
+      "file": "t_json/test_t_json.c",
+      "line": 577,
+      "column": 5,
+      "function": "td_accept_a46",
+      "ordinal": 6,
+      "cond_text": "td_tok_eq(\u0026toks[TEST_A46_TOKS - 1U], \u0026a46_last) == T_TRUE",
+      "kind": "assert"
+    },
+    "ad6bebd2": {
+      "file": "t_json/test_t_json.c",
+      "line": 834,
+      "column": 9,
+      "function": "tc_expect",
+      "ordinal": 4,
+      "cond_text": "n == TEST_FILL_WORD",
+      "kind": "assert"
+    },
+    "af16f38b": {
+      "file": "t_json/test_t_json.c",
+      "line": 1340,
+      "column": 9,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 1,
+      "cond_text": "t_json_table_entry(T_JSON_TBL_STRUCT, c) == tc_struct(b)",
+      "kind": "assert"
+    },
+    "b553e9e6": {
+      "file": "t_json/test_t_json.c",
+      "line": 572,
+      "column": 5,
+      "function": "td_accept_a46",
+      "ordinal": 2,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)tv_a46, TV_A46_LEN, toks, TEST_A46_TOKS, \u0026n) ==\n             T_JSON_OK",
+      "kind": "assert"
+    },
+    "b602f95d": {
+      "file": "t_json/test_t_json.c",
+      "line": 750,
+      "column": 5,
+      "function": "test_escape_over_limit",
+      "ordinal": 2,
+      "cond_text": "(r == TEST_FILL_WORD) \u0026\u0026 (dst[0] == TEST_FILL)",
+      "kind": "assert"
+    },
+    "b656d29f": {
+      "file": "t_json/test_t_json.c",
+      "line": 851,
+      "column": 13,
+      "function": "tc_statuses_distinct",
+      "ordinal": 2,
+      "cond_text": "all[i] != all[j]",
+      "kind": "assert"
+    },
+    "b679817a": {
+      "file": "t_json/test_t_json.c",
+      "line": 686,
+      "column": 9,
+      "function": "td_escape_row",
+      "ordinal": 4,
+      "cond_text": "(st == T_JSON_ERR_CAPACITY) \u0026\u0026 (r == e-\u003eout_len)",
+      "kind": "assert"
+    },
+    "b74dcb16": {
+      "file": "t_json/test_t_json.c",
+      "line": 768,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 7,
+      "cond_text": "t_json_escape_str(NULL, 0U, dst, 4U, \u0026r) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "bc1158a0": {
+      "file": "t_json/test_t_json.c",
+      "line": 942,
+      "column": 5,
+      "function": "tc_resume_row",
+      "ordinal": 9,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)r-\u003ein, r-\u003elen, NULL, 0U, \u0026n) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "bce994dc": {
+      "file": "t_json/test_t_json.c",
+      "line": 721,
+      "column": 5,
+      "function": "td_size_query",
+      "ordinal": 2,
+      "cond_text": "r == e-\u003eout_len",
+      "kind": "assert"
+    },
+    "bd60281d": {
+      "file": "t_json/formal_t_json.c",
+      "line": 105,
+      "column": 9,
+      "function": "formal_depth",
+      "ordinal": 4,
+      "cond_text": "(st == T_JSON_ERR_NOMEM) == (caps[i] \u003c (t_u32)T_JSON_MAX_DEPTH)",
+      "kind": "assert"
+    },
+    "be5a5320": {
+      "file": "t_json/test_t_json.c",
+      "line": 1034,
+      "column": 5,
+      "function": "tc_depth64_tokens",
+      "ordinal": 1,
+      "cond_text": "len == 128U",
+      "kind": "assert"
+    },
+    "bea23389": {
+      "file": "t_json/t_json.c",
+      "line": 1104,
+      "column": 5,
+      "function": "je_measure",
+      "ordinal": 1,
+      "cond_text": "total \u003c= T_JSON_MAX_LIMIT",
+      "kind": "assert"
+    },
+    "bf22c80f": {
+      "file": "t_json/test_t_json.c",
+      "line": 923,
+      "column": 5,
+      "function": "tc_resume_row",
+      "ordinal": 2,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "bfc3a27a": {
+      "file": "t_json/t_json.c",
+      "line": 798,
+      "column": 5,
+      "function": "jp_action",
+      "ordinal": 1,
+      "cond_text": "act \u003c= JA_LITERAL",
+      "kind": "assert"
+    },
+    "c00d00e9": {
+      "file": "t_json/formal_t_json.c",
+      "line": 127,
+      "column": 9,
+      "function": "formal_escape",
+      "ordinal": 2,
+      "cond_text": "st == T_JSON_ERR_CAPACITY",
+      "kind": "assert"
+    },
+    "c05e0eba": {
+      "file": "t_json/test_t_json.c",
+      "line": 1115,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 3,
+      "cond_text": "t_json_parse(NULL, one, 1U, tok, 1U, \u0026n) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "c0650b02": {
+      "file": "t_json/test_t_json.c",
+      "line": 552,
+      "column": 13,
+      "function": "td_accept_row",
+      "ordinal": 5,
+      "cond_text": "td_is_fill(\u0026toks[i]) == T_TRUE",
+      "kind": "assert"
+    },
+    "c0d67cc0": {
+      "file": "t_json/test_t_json.c",
+      "line": 761,
+      "column": 5,
+      "function": "td_escape_args",
+      "ordinal": 1,
+      "cond_text": "t_json_escape_str((const t_u8 *)\"ab\", 2U, dst, 4U, NULL) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "c1ba8a79": {
+      "file": "t_json/test_t_json.c",
+      "line": 1149,
+      "column": 5,
+      "function": "tc_args_finished",
+      "ordinal": 7,
+      "cond_text": "n == 2U",
+      "kind": "assert"
+    },
+    "c52dd4af": {
+      "file": "t_json/test_t_json.c",
+      "line": 720,
+      "column": 5,
+      "function": "td_size_query",
+      "ordinal": 1,
+      "cond_text": "t_json_escape_str((const t_u8 *)e-\u003ein, e-\u003elen, NULL, 0U, \u0026r) == want",
+      "kind": "assert"
+    },
+    "c6309ec1": {
+      "file": "t_json/test_t_json.c",
+      "line": 594,
+      "column": 5,
+      "function": "test_accept_table",
+      "ordinal": 1,
+      "cond_text": "i == TV_ACC_ROWS",
+      "kind": "assert"
+    },
+    "c6d0a4ad": {
+      "file": "t_json/test_t_json.c",
+      "line": 1344,
+      "column": 9,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 5,
+      "cond_text": "t_json_table_entry(T_JSON_TBL_HEX, c) == tc_hex(b)",
+      "kind": "assert"
+    },
+    "c6ea6964": {
+      "file": "t_json/test_t_json.c",
+      "line": 930,
+      "column": 5,
+      "function": "tc_resume_row",
+      "ordinal": 4,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)r-\u003ein, r-\u003elen, toks, TEST_RESUME_TOKS, \u0026n) ==\n             T_JSON_OK",
+      "kind": "assert"
+    },
+    "c9133164": {
+      "file": "t_json/test_t_json.c",
+      "line": 749,
+      "column": 5,
+      "function": "test_escape_over_limit",
+      "ordinal": 1,
+      "cond_text": "t_json_escape_str(one, T_JSON_MAX_LIMIT + 1UL, dst, 4U, \u0026r) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "cb5df36f": {
+      "file": "t_json/t_json.c",
+      "line": 1165,
+      "column": 5,
+      "function": "t_json_escape_str",
+      "ordinal": 1,
+      "cond_text": "(st != T_JSON_OK) || (need \u003c= dst_cap)",
+      "kind": "assert"
+    },
+    "ccb631d8": {
+      "file": "t_json/test_t_json.c",
+      "line": 898,
+      "column": 9,
+      "function": "test_nomem_retry",
+      "ordinal": 2,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)doc, TEST_RETRY_LEN, first, k, \u0026n) ==\n                 T_JSON_ERR_NOMEM",
+      "kind": "assert"
+    },
+    "cd801451": {
+      "file": "t_json/test_t_json.c",
+      "line": 1041,
+      "column": 9,
+      "function": "tc_depth64_tokens",
+      "ordinal": 6,
+      "cond_text": "(toks[k].end == (t_i32)end) \u0026\u0026 (toks[k].size == 1U)",
+      "kind": "assert"
+    },
+    "d62b2218": {
+      "file": "t_json/test_t_json.c",
+      "line": 955,
+      "column": 5,
+      "function": "test_resume_prefixes",
+      "ordinal": 1,
+      "cond_text": "i == 4U",
+      "kind": "assert"
+    },
+    "d64c6cc8": {
+      "file": "t_json/formal_t_json.c",
+      "line": 107,
+      "column": 5,
+      "function": "formal_depth",
+      "ordinal": 5,
+      "cond_text": "t_json_parse(\u0026p, formal_deep, FORMAL_DEEP_LEN, toks, FORMAL_DEEP_TOKS, \u0026count) ==\n             T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "d9c1eb5d": {
+      "file": "t_json/test_t_json.c",
+      "line": 687,
+      "column": 9,
+      "function": "td_escape_row",
+      "ordinal": 5,
+      "cond_text": "td_untouched(dst, 0U, TEST_ESC_CAP) == T_TRUE",
+      "kind": "assert"
+    },
+    "db6a25f8": {
+      "file": "t_json/t_json.c",
+      "line": 429,
+      "column": 5,
+      "function": "jp_value_done",
+      "ordinal": 1,
+      "cond_text": "p-\u003estate != JS_COLON",
+      "kind": "assert"
+    },
+    "dc4ed6cf": {
+      "file": "t_json/test_t_json.c",
+      "line": 865,
+      "column": 5,
+      "function": "test_nomem_vs_no_parent",
+      "ordinal": 1,
+      "cond_text": "t_json_init(\u0026p) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "dc60a580": {
+      "file": "t_json/test_t_json.c",
+      "line": 1341,
+      "column": 9,
+      "function": "test_class_tables_match_predicates",
+      "ordinal": 2,
+      "cond_text": "t_json_table_entry(T_JSON_TBL_STRING, c) == tc_string(b)",
+      "kind": "assert"
+    },
+    "dce1c046": {
+      "file": "t_json/t_json.c",
+      "line": 982,
+      "column": 13,
+      "function": "jp_run",
+      "ordinal": 1,
+      "cond_text": "(st != T_JSON_OK) || (p-\u003epos \u003e pos)",
+      "kind": "assert"
+    },
+    "dd21c4b3": {
+      "file": "t_json/test_t_json.c",
+      "line": 908,
+      "column": 13,
+      "function": "test_nomem_retry",
+      "ordinal": 5,
+      "cond_text": "td_tok_eq(\u0026big[i], \u0026want[i]) == T_TRUE",
+      "kind": "assert"
+    },
+    "dd5880d4": {
+      "file": "t_json/t_json.c",
+      "line": 398,
+      "column": 5,
+      "function": "jp_leave",
+      "ordinal": 1,
+      "cond_text": "(p-\u003econt \u003c= p-\u003esup) \u0026\u0026 (kind \u003c= JK_ARR)",
+      "kind": "assert"
+    },
+    "ded1d41e": {
+      "file": "t_json/test_t_json.c",
+      "line": 609,
+      "column": 5,
+      "function": "td_reject",
+      "ordinal": 5,
+      "cond_text": "t_json_parse(\u0026p, in, len, NULL, 0U, \u0026n) == want",
+      "kind": "assert"
+    },
+    "df4bf921": {
+      "file": "t_json/test_t_json.c",
+      "line": 684,
+      "column": 9,
+      "function": "td_escape_row",
+      "ordinal": 3,
+      "cond_text": "td_untouched(dst, 0U, TEST_ESC_CAP) == T_TRUE",
+      "kind": "assert"
+    },
+    "e1ecb932": {
+      "file": "t_json/t_json.c",
+      "line": 902,
+      "column": 5,
+      "function": "jp_punct",
+      "ordinal": 1,
+      "cond_text": "act \u003c JA_OPEN_OBJ",
+      "kind": "assert"
+    },
+    "e6cae36e": {
+      "file": "t_json/test_t_json.c",
+      "line": 1144,
+      "column": 5,
+      "function": "tc_args_finished",
+      "ordinal": 3,
+      "cond_text": "t_json_parse(\u0026p, (const t_u8 *)in, 3U, toks, 4U, \u0026n) == T_JSON_ERR_ARG",
+      "kind": "assert"
+    },
+    "ed0247ab": {
+      "file": "t_json/formal_t_json.c",
+      "line": 138,
+      "column": 5,
+      "function": "formal_escape",
+      "ordinal": 6,
+      "cond_text": "t_json_escape_str(formal_bad, 3U, dst, cap, \u0026r) == T_JSON_ERR_INVAL",
+      "kind": "assert"
+    },
+    "eda1ca4d": {
+      "file": "t_json/test_t_json.c",
+      "line": 1100,
+      "column": 5,
+      "function": "test_depth_65_fails",
+      "ordinal": 7,
+      "cond_text": "n == TEST_FILL_WORD",
+      "kind": "assert"
+    },
+    "ee101c0b": {
+      "file": "t_json/formal_t_json.c",
+      "line": 86,
+      "column": 5,
+      "function": "formal_parse_doc",
+      "ordinal": 10,
+      "cond_text": "t_json_parse(\u0026p, doc, FORMAL_DOC_LEN, toks, FORMAL_DOC_TOKS, \u0026count) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "f0e1fb95": {
+      "file": "t_json/test_t_json.c",
+      "line": 943,
+      "column": 5,
+      "function": "tc_resume_row",
+      "ordinal": 10,
+      "cond_text": "n == r-\u003ecount",
+      "kind": "assert"
+    },
+    "f1f4bafd": {
+      "file": "t_json/t_json.c",
+      "line": 506,
+      "column": 5,
+      "function": "jp_hex4",
+      "ordinal": 1,
+      "cond_text": "(res != JR_MORE) || (v \u003c= JU_UNIT_MAX)",
+      "kind": "assert"
+    },
+    "f50c8eb5": {
+      "file": "t_json/test_t_json.c",
+      "line": 1121,
+      "column": 5,
+      "function": "tc_args_refused",
+      "ordinal": 9,
+      "cond_text": "t_json_parse(\u0026p, one, 1U, tok, 1U, \u0026n) == T_JSON_OK",
+      "kind": "assert"
+    },
+    "f92b780d": {
+      "file": "t_json/test_t_json.c",
+      "line": 849,
+      "column": 9,
+      "function": "tc_statuses_distinct",
+      "ordinal": 1,
+      "cond_text": "((t_i32)all[i] \u003e= 0) \u0026\u0026 ((t_i32)all[i] != T_JSON_NONE)",
+      "kind": "assert"
+    },
+    "fdf07796": {
+      "file": "t_json/formal_t_json.c",
+      "line": 73,
+      "column": 13,
+      "function": "formal_parse_doc",
+      "ordinal": 3,
+      "cond_text": "t_json_parse(\u0026p, doc, FORMAL_DOC_LEN, toks, FORMAL_DOC_TOKS, \u0026count) ==\n                     T_JSON_OK",
+      "kind": "assert"
+    }
+  }
+}

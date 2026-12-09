@@ -35,8 +35,8 @@ Status enum `t_json_status_t`: `T_JSON_OK`, `T_JSON_ERR_ARG`, `T_JSON_ERR_NOMEM`
 
 ## Performance & Verification
 
-Measured single-threaded on x86-64 (AMD Ryzen 7 7840U, GCC `-O3`, full RFC 8259 + UTF-8 + surrogate checks + `T_ASSERT` active on every call; full details in [`BENCH.md`](BENCH.md)):
-- **Throughput:** `2,424 MiB/s` (long strings), `1,568 MiB/s` (mixed lock/report JSON with UTF-8), `1,082 MiB/s` (small objects), `663 MiB/s` (numbers), and `435 MiB/s` (60-level deep nesting).
+Measured single-threaded on x86-64 (AMD Ryzen 7 7840U, GCC `-O3`, full RFC 8259 + UTF-8 + surrogate checks + `t_assert` active in every build; full details in [`BENCH.md`](BENCH.md)):
+- **Throughput:** `2,692 MiB/s` (long strings), `1,698 MiB/s` (mixed lock/report JSON with UTF-8), `1,171 MiB/s` (small objects), `714 MiB/s` (numbers), and `474 MiB/s` (60-level deep nesting).
 - **Conformance:** 50,403 JSON documents (seeds, fixed-seed mutants, nesting sweeps 1–80) and 85,792 escaper inputs verified against RFC 8259 / Python `json` with zero discrepancies, plus byte-by-byte streaming and `T_JSON_ERR_NOMEM` resumption checks.
 - **Tartarus Tier 0 verification:** Layer 0 SHA-256 contract lock, Layer 1 (GCC `-fanalyzer`, Clang 20, Clang-Tidy, Cppcheck MISRA C:2025, `tartarus-lint`), Layer 2 (16-bit DOS on FreeDOS QEMU), Layer 3 (32-bit big-endian SPARC LEON3 + glibc), Layer 4 (ASan/LSan/UBSan/MSan/TySan, musl, Windows LLP64, `100%` fn / `>= 85%` line coverage, cross-arch differential execution), and Layer 5 (CBMC bounded model checking, `--unwind 70`).
 
