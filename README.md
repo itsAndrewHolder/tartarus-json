@@ -1,5 +1,7 @@
 # tartarus-json (`t_json`)
 
+> **Moved.** This code moved to [Tartarus](https://github.com/itsAndrewHolder/Tartarus), folder `core/t_json`. This repository gets no more updates.
+
 A freestanding, zero-allocation ISO C89 zero-copy RFC 8259 JSON tokenizer and bounded string escaper — verified end-to-end by **[Tartarus](https://github.com/itsAndrewHolder/Tartarus)** (Tier 0 `portable`, MISRA C:2025 zero deviations).
 
 ## Features
